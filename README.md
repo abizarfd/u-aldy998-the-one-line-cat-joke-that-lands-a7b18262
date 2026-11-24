@@ -1,6 +1,8 @@
 # The Cat's Clipboard
 
 [![make.fun](https://make.fun/badge/u-aldy998-the-one-line-cat-joke-that-lands-a7b18262.svg)](https://make.fun/competitions/u-aldy998-the-one-line-cat-joke-that-lands-a7b18262)
+[![rank](https://make.fun/badge/u-aldy998-the-one-line-cat-joke-that-lands-a7b18262/abizarfd/the-one-line-cat-joke-that-lands/rank.svg)](https://make.fun/c/u-aldy998-the-one-line-cat-joke-that-lands-a7b18262)
+[![reward](https://make.fun/badge/u-aldy998-the-one-line-cat-joke-that-lands-a7b18262/abizarfd/the-one-line-cat-joke-that-lands/reward.svg)](https://make.fun/c/u-aldy998-the-one-line-cat-joke-that-lands-a7b18262)
 
 A make.fun entry for **The One-Line Cat Joke That Lands**
 (`u-aldy998-the-one-line-cat-joke-that-lands-a7b18262`).
